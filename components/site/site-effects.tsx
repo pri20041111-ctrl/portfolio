@@ -5,8 +5,16 @@ import { useEffect } from "react";
 export function SiteEffects() {
   useEffect(() => {
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const revealElements = document.querySelectorAll<HTMLElement>("[data-reveal]");
+
+    document.querySelectorAll<HTMLElement>("[data-stagger]").forEach((group) => {
+      Array.from(group.children).forEach((child, index) => {
+        (child as HTMLElement).style.setProperty("--reveal-index", String(index));
+      });
+    });
+
     if (reduceMotion) {
-      document.querySelectorAll("[data-reveal]").forEach((element) => element.classList.add("is-visible"));
+      revealElements.forEach((element) => element.classList.add("is-visible"));
       return;
     }
     const observer = new IntersectionObserver((entries) => {
@@ -16,8 +24,8 @@ export function SiteEffects() {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
-    document.querySelectorAll("[data-reveal]").forEach((element) => observer.observe(element));
+    }, { threshold: 0.13, rootMargin: "0px 0px -6% 0px" });
+    revealElements.forEach((element) => observer.observe(element));
     return () => observer.disconnect();
   }, []);
   return null;

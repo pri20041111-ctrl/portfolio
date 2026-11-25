@@ -17,5 +17,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><a className="skip-link" href="#main">Skip to content</a><SiteHeader />{children}<SiteFooter /><div className="mobile-sticky-cta"><ButtonLink href={siteConfig.bookingUrl}>Book a free consultation</ButtonLink></div><SiteEffects /></body></html>;
+  return <html lang="en"><body><a className="skip-link" href="#main">Skip to content</a><SiteHeader /><div className="page-enter">{children}</div><SiteFooter /><div className="mobile-sticky-cta"><ButtonLink href={siteConfig.bookingUrl}>Book a free consultation</ButtonLink></div><SiteEffects /></body></html>;
 }
