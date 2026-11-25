@@ -23,7 +23,7 @@ export default function Home() {
     <section className="hero"><div className="container hero-grid">
       <div className="hero-copy">
         <p className="eyebrow">AI marketing expert for small businesses</p>
-        <h1 className="hero-title"><span className="hero-line">Turn AI into a</span> <span className="hero-line accent">practical growth system.</span></h1>
+        <h1 className="hero-title"><span className="hero-line">Turn AI into a</span> <span className="hero-line accent editorial-italic">practical growth system.</span></h1>
         <p className="lead hero-support">I help small business owners attract better-fit customers, create stronger content, and make smarter marketing decisions using AI-powered strategies grounded in how people actually buy.</p>
         <div className="hero-actions hero-action-group"><ButtonLink href={siteConfig.bookingUrl}>Book a free consultation</ButtonLink><ButtonLink href="/services" variant="secondary">Explore my services</ButtonLink></div>
         <div className="hero-proof hero-trust"><span aria-hidden="true"><i>AI</i><i>DM</i><i>↗</i></span><p>Strategy first · AI with purpose · Practical next steps</p></div>
@@ -40,39 +40,39 @@ export default function Home() {
     <div className="value-strip"><div className="container value-strip-inner"><div className="value-item"><Eye/>More visibility</div><div className="value-item"><FileText/>Better content</div><div className="value-item"><Users/>Stronger leads</div><div className="value-item"><ChartNoAxesCombined/>Smarter growth</div></div></div>
 
     <section className="section section-soft"><div className="container">
-      <SectionHeading eyebrow="The problem" title={<>Your business doesn’t need more marketing. It needs <span className="accent">better marketing.</span></>} intro="More posts, more tools, and more activity do not automatically create customers. The real problem is usually a system that lacks focus." />
+      <SectionHeading eyebrow="The problem" title={<>Your business doesn’t need more marketing. It needs <span className="accent editorial-italic">better marketing.</span></>} intro="More posts, more tools, and more activity do not automatically create customers. The real problem is usually a system that lacks focus." />
       <div className="problem-grid" data-reveal data-stagger>{problems.map(({icon:Icon,title,text})=><article className="problem-card" key={title}><Icon/><h3>{title}</h3><p>{text}</p></article>)}</div>
       <p className="problem-end" data-reveal>That is where I come in: turning scattered marketing work into a clear, usable direction.</p>
     </div></section>
 
     <section className="section section-dark"><div className="container approach-grid">
-      <div className="approach-copy" data-reveal><p className="eyebrow eyebrow-light">My approach</p><h2>I turn AI into a practical marketing system for your business.</h2><p className="lead" style={{color:"#b7c1cf"}}>AI works best when it strengthens good marketing—not when it replaces thinking. I connect the tools to your goals, customers, and day-to-day reality.</p><ButtonLink href="/about" variant="light">How I work</ButtonLink></div>
+      <div className="approach-copy" data-reveal><p className="eyebrow eyebrow-light">My approach</p><h2>I turn AI into a <span className="editorial-italic">practical marketing system</span> for your business.</h2><p className="lead" style={{color:"#b7c1cf"}}>AI works best when it strengthens good marketing—not when it replaces thinking. I connect the tools to your goals, customers, and day-to-day reality.</p><ButtonLink href="/about" variant="light">How I work</ButtonLink></div>
       <div className="approach-panel" data-reveal data-stagger>{pillars.map(({icon:Icon,title,text})=><div className="pillar" key={title}><span className="pillar-icon"><Icon size={22}/></span><div><h3>{title}</h3><p>{text}</p></div></div>)}</div>
     </div></section>
 
     <section className="section"><div className="container">
-      <SectionHeading eyebrow="Services" title="The strategy, systems, and support to market with more clarity." intro="Start with the constraint that matters most. Each service is shaped around your business—not a fixed agency package." />
+      <SectionHeading eyebrow="Services" title={<>The strategy, systems, and support to market with <span className="editorial-italic">more clarity.</span></>} intro="Start with the constraint that matters most. Each service is shaped around your business—not a fixed agency package." />
       <div className="service-grid" data-reveal data-stagger>{services.slice(0,6).map((service)=><article className="service-card" key={service.slug}><span className="service-icon"><service.icon size={24}/></span><h3>{service.title}</h3><p>{service.description}</p><a href={`/services#${service.slug}`} className="text-link">Learn more</a></article>)}</div>
       <div style={{marginTop:32}}><ButtonLink href="/services" variant="secondary">View all services</ButtonLink></div>
     </div></section>
 
     <section className="section section-dark"><div className="container">
-      <SectionHeading eyebrow="How it works" title="A useful plan in three straightforward steps." intro="The free consultation is a working strategy session—not a disguised sales call." />
+      <SectionHeading eyebrow="How it works" title={<>A useful plan in <span className="editorial-italic">three straightforward steps.</span></>} intro="The free consultation is a working strategy session—not a disguised sales call." />
       <div className="steps" data-reveal data-stagger><article className="step-card"><h3>Book a free consultation</h3><p>We discuss your business, customers, goals, and the marketing challenges getting in the way.</p></article><article className="step-card"><h3>Get your customized strategy</h3><p>I analyze your current presence and identify the most useful opportunities for improvement.</p></article><article className="step-card"><h3>Start implementing</h3><p>You receive practical recommendations and a plan you can begin using immediately.</p></article></div>
       <div className="steps-cta"><ButtonLink href={siteConfig.bookingUrl} variant="light">Book your free consultation</ButtonLink></div>
     </div></section>
 
     <section className="section"><div className="container differentiator">
-      <div className="difference-statement" data-reveal><p className="eyebrow eyebrow-light">Why work with me</p><h2>Marketing strategy meets AI.</h2><p>The goal is not to use AI because it is trendy. The goal is to use it where it makes good marketing faster, smarter, and more consistent.</p></div>
+      <div className="difference-statement" data-reveal><p className="eyebrow eyebrow-light">Why work with me</p><h2>Marketing strategy <span className="editorial-italic">meets AI.</span></h2><p>The goal is not to use AI because it is trendy. The goal is to use it where it makes good marketing faster, smarter, and more consistent.</p></div>
       <div className="feature-list" data-reveal data-stagger><article className="feature-card"><Lightbulb/><h3>Strategy first</h3><p>Every tool and tactic connects to a business reason.</p></article><article className="feature-card"><BrainCircuit/><h3>AI with purpose</h3><p>Use cases are chosen for value, not novelty.</p></article><article className="feature-card"><MousePointerClick/><h3>Practical implementation</h3><p>Recommendations come with a clear way to act.</p></article><article className="feature-card"><ChartNoAxesCombined/><h3>Business-focused results</h3><p>Measure what leads to conversations, customers, and growth.</p></article></div>
     </div></section>
 
     <section className="section section-soft"><div className="container about-preview">
       <div className="about-photo" data-reveal="scale"><img src={siteConfig.profileImage} alt="Portrait placeholder for the AI marketing expert" /></div>
-      <div className="about-copy" data-reveal="right"><p className="eyebrow">The person behind the strategy</p><h2>Hi, I’m <span className="accent">{siteConfig.name}.</span></h2><p className="lead">I’m an AI Marketing Expert focused on helping small businesses make technology and digital marketing useful—not complicated.</p><p>I combine customer insight, marketing strategy, creative thinking, and practical AI workflows to help businesses build a stronger presence and turn attention into real opportunities.</p><div className="expertise-pills"><span>AI Marketing</span><span>Digital Strategy</span><span>Content</span><span>Automation</span><span>Lead Generation</span><span>Conversion</span></div><ButtonLink href="/about" variant="secondary">Learn more about me</ButtonLink></div>
+      <div className="about-copy" data-reveal="right"><p className="eyebrow handwritten-note">The person behind the strategy</p><h2>Hi, I’m <span className="accent editorial-italic">{siteConfig.name}.</span></h2><p className="lead">I’m an AI Marketing Expert focused on helping small businesses make technology and digital marketing useful—not complicated.</p><p>I combine customer insight, marketing strategy, creative thinking, and practical AI workflows to help businesses build a stronger presence and turn attention into real opportunities.</p><div className="expertise-pills"><span>AI Marketing</span><span>Digital Strategy</span><span>Content</span><span>Automation</span><span>Lead Generation</span><span>Conversion</span></div><ButtonLink href="/about" variant="secondary">Learn more about me</ButtonLink></div>
     </div></section>
 
-    <section className="section"><div className="container"><SectionHeading eyebrow="The transformation" title="From scattered activity to a marketing system that makes sense." intro="No invented case studies or impossible promises—just the practical shift the work is designed to support." />
+    <section className="section"><div className="container"><SectionHeading eyebrow="The transformation" title={<>From scattered activity to a <span className="editorial-italic">marketing system that makes sense.</span></>} intro="No invented case studies or impossible promises—just the practical shift the work is designed to support." />
       <div className="transformation-grid" data-reveal data-stagger>{[["Random marketing","Strategic priorities"],["Hours of manual work","AI-assisted workflows"],["Low online visibility","A consistent presence"],["Traffic without results","A clearer path to action"]].map(([from,to])=><div className="transformation" key={from}><div><small>From</small><strong>{from}</strong></div><ArrowRight/><div><small>To</small><strong>{to}</strong></div></div>)}</div>
     </div></section>
 

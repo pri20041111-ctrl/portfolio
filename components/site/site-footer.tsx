@@ -4,7 +4,7 @@ import { ButtonLink } from "./button-link";
 export function SiteFooter() {
   return <footer className="site-footer">
     <div className="container footer-cta" data-reveal>
-      <div><p className="eyebrow eyebrow-light">Your next best move</p><h2>Ready to grow with smarter marketing?</h2></div>
+      <div><p className="eyebrow eyebrow-light handwritten-note">Your next best move</p><h2>Ready to grow with <span className="editorial-italic">smarter marketing?</span></h2></div>
       <div><p>Get an expert view of what is working, what is missing, and where your strongest opportunities are.</p><ButtonLink href={siteConfig.bookingUrl} variant="light">Book a free consultation</ButtonLink></div>
     </div>
     <div className="container footer-grid" data-reveal data-stagger>
