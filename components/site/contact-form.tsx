@@ -1,0 +1,44 @@
+"use client";
+
+import { useState } from "react";
+import { LoaderCircle } from "lucide-react";
+
+type Status = "idle" | "loading" | "success" | "error";
+
+export function ContactForm() {
+  const [status, setStatus] = useState<Status>("idle");
+  const [message, setMessage] = useState("");
+
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    const data = Object.fromEntries(new FormData(form));
+    if (String(data.message || "").trim().length < 20) {
+      setStatus("error"); setMessage("Please add a little more detail—at least 20 characters."); return;
+    }
+    setStatus("loading"); setMessage("");
+    try {
+      const response = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+      const result = await response.json() as { message?: string };
+      if (!response.ok) throw new Error(result.message || "Something went wrong.");
+      setStatus("success"); setMessage("Thanks—your message has been received. I'll get back to you soon."); form.reset();
+    } catch (error) {
+      setStatus("error"); setMessage(error instanceof Error ? error.message : "Something went wrong. Please try again.");
+    }
+  }
+
+  return <form className="contact-form" onSubmit={handleSubmit} noValidate>
+    <div className="form-grid">
+      <label><span>Name *</span><input name="name" autoComplete="name" required minLength={2} /></label>
+      <label><span>Email *</span><input name="email" type="email" autoComplete="email" required /></label>
+      <label><span>Business name *</span><input name="business" autoComplete="organization" required minLength={2} /></label>
+      <label><span>Website</span><input name="website" type="url" inputMode="url" placeholder="https://" /></label>
+      <label><span>Phone <em>(optional)</em></span><input name="phone" type="tel" autoComplete="tel" /></label>
+      <label><span>What do you need help with? *</span><select name="need" required defaultValue=""><option value="" disabled>Select one</option><option>Marketing strategy</option><option>Content and social media</option><option>AI tools and automation</option><option>Lead generation</option><option>Conversion optimization</option><option>Not sure yet</option></select></label>
+      <label className="form-full"><span>Tell me about your goals and challenges *</span><textarea name="message" rows={6} required minLength={20} maxLength={2000} /></label>
+    </div>
+    <button type="submit" className="button button-primary form-submit" disabled={status === "loading"}>{status === "loading" ? <><LoaderCircle className="spin" /> Sending…</> : "Send message"}</button>
+    {message && <p className={`form-status form-${status}`} role="status">{message}</p>}
+  </form>;
+}
