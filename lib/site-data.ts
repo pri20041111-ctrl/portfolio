@@ -10,8 +10,8 @@ import {
 } from "lucide-react";
 
 export const siteConfig = {
-  name: "Your Name",
-  shortName: "YN",
+  name: "Princy Acharya",
+  shortName: "PA",
   role: "AI Marketing Expert",
   email: "hello@yourdomain.com",
   siteUrl: "https://ai-marketing-expert-portfolio.etherealloach3.chatgpt.site",
