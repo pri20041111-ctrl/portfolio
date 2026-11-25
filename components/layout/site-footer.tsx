@@ -1,5 +1,6 @@
-import { navigation, services, siteConfig } from "@/lib/site-data";
-import { ButtonLink } from "./button-link";
+import { navigation, siteConfig } from "@/config/site";
+import { services } from "@/content";
+import { ButtonLink } from "@/components/shared/button-link";
 
 export function SiteFooter() {
   return <footer className="site-footer">

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Bot, ChartNoAxesCombined, Compass, FileText, Megaphone, Repeat2, Sparkles, Target } from "lucide-react";
-import { ButtonLink } from "@/components/site/button-link";
-import { CTASection } from "@/components/site/cta-section";
-import { SectionHeading } from "@/components/site/section-heading";
-import { siteConfig } from "@/lib/site-data";
+import { ButtonLink } from "@/components/shared/button-link";
+import { CTASection } from "@/components/sections/cta-section";
+import { SectionHeading } from "@/components/sections/section-heading";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = { title: "About", description: "Meet the AI marketing strategist helping small businesses turn technology into clear, practical marketing systems." };
 

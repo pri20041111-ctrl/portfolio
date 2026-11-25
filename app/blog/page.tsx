@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { CTASection } from "@/components/site/cta-section";
-import { SectionHeading } from "@/components/site/section-heading";
-import { blogPosts } from "@/lib/site-data";
+import { CTASection } from "@/components/sections/cta-section";
+import { SectionHeading } from "@/components/sections/section-heading";
+import { blogPosts } from "@/content";
 
 export const metadata: Metadata = { title: "Blog", description: "Practical articles on AI marketing, digital strategy, content, automation, and small business growth." };
 

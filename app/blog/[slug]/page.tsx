@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CTASection } from "@/components/site/cta-section";
-import { blogPosts, siteConfig } from "@/lib/site-data";
+import { CTASection } from "@/components/sections/cta-section";
+import { siteConfig } from "@/config/site";
+import { blogPosts } from "@/content";
 
 export function generateStaticParams(){return blogPosts.map(post=>({slug:post.slug}))}
 

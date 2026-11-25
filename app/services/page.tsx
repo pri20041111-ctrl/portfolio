@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { ButtonLink } from "@/components/site/button-link";
-import { CTASection } from "@/components/site/cta-section";
-import { SectionHeading } from "@/components/site/section-heading";
-import { services, siteConfig } from "@/lib/site-data";
+import { ButtonLink } from "@/components/shared/button-link";
+import { CTASection } from "@/components/sections/cta-section";
+import { SectionHeading } from "@/components/sections/section-heading";
+import { siteConfig } from "@/config/site";
+import { services } from "@/content";
 
 export const metadata: Metadata = { title: "Services", description: "AI marketing strategy, content, automation, lead generation, digital audits, and conversion support for small businesses." };
 

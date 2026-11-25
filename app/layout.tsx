@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { SiteFooter } from "@/components/site/site-footer";
-import { SiteHeader } from "@/components/site/site-header";
-import { SiteEffects } from "@/components/site/site-effects";
-import { ButtonLink } from "@/components/site/button-link";
-import { siteConfig } from "@/lib/site-data";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/layout/site-header";
+import { SiteEffects } from "@/components/effects/site-effects";
+import { ButtonLink } from "@/components/shared/button-link";
+import { siteConfig } from "@/config/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   keywords: ["AI marketing expert", "AI marketing for small businesses", "AI digital marketing", "small business marketing strategy"],
   openGraph: { type: "website", title: `${siteConfig.name} | AI Marketing Expert`, description: "Strategy-first AI marketing for small businesses.", url: siteConfig.siteUrl },
   twitter: { card: "summary_large_image", title: `${siteConfig.name} | AI Marketing Expert`, description: "Strategy-first AI marketing for small businesses." },
-  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+  icons: { icon: "/brand/favicon.svg", shortcut: "/brand/favicon.svg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

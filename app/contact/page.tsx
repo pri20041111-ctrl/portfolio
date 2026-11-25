@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { CheckCircle2 } from "lucide-react";
-import { ContactForm } from "@/components/site/contact-form";
-import { ButtonLink } from "@/components/site/button-link";
-import { siteConfig } from "@/lib/site-data";
+import { ContactForm } from "@/components/forms/contact-form";
+import { ButtonLink } from "@/components/shared/button-link";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = { title: "Contact", description: "Book a free AI marketing consultation or send a message about your small business marketing goals." };
 

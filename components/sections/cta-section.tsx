@@ -1,6 +1,6 @@
 import { Check } from "lucide-react";
-import { siteConfig } from "@/lib/site-data";
-import { ButtonLink } from "./button-link";
+import { siteConfig } from "@/config/site";
+import { ButtonLink } from "@/components/shared/button-link";
 
 export function CTASection() {
   return <section className="section section-cta"><div className="container cta-card" data-reveal>

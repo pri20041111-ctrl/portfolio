@@ -1,0 +1,18 @@
+export const siteConfig = {
+  name: "Princy Acharya",
+  shortName: "PA",
+  role: "AI Marketing Expert",
+  email: "hello@yourdomain.com",
+  siteUrl: "https://ai-marketing-expert-portfolio.etherealloach3.chatgpt.site",
+  bookingUrl: "/contact#consultation",
+  profileImage: "/images/profile-placeholder.svg",
+  socialLinks: [] as { label: string; href: string }[],
+};
+
+export const navigation = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/contact" },
+] as const;

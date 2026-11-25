@@ -1,8 +1,9 @@
 import { ArrowRight, Bot, BrainCircuit, ChartNoAxesCombined, CheckCircle2, Clock3, Eye, FileText, Lightbulb, Megaphone, MousePointerClick, Repeat2, Search, Sparkles, Target, Users } from "lucide-react";
-import { ButtonLink } from "@/components/site/button-link";
-import { CTASection } from "@/components/site/cta-section";
-import { SectionHeading } from "@/components/site/section-heading";
-import { services, siteConfig } from "@/lib/site-data";
+import { ButtonLink } from "@/components/shared/button-link";
+import { CTASection } from "@/components/sections/cta-section";
+import { SectionHeading } from "@/components/sections/section-heading";
+import { siteConfig } from "@/config/site";
+import { services } from "@/content";
 
 const problems = [
   { icon: FileText, title: "Posting without a strategy", text: "You create content, but you cannot tell whether it is helping the business move forward." },

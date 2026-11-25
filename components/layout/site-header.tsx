@@ -3,7 +3,7 @@
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { navigation, siteConfig } from "@/lib/site-data";
+import { navigation, siteConfig } from "@/config/site";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
