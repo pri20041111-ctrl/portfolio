@@ -19,6 +19,18 @@ const pillars = [
   { icon: ChartNoAxesCombined, title: "Growth and conversion", text: "Make the journey from attention to inquiry, sale, and loyalty easier to follow." },
 ];
 
+const toolkit = [
+  { mark: "AI", name: "ChatGPT", category: "Research & ideation" },
+  { mark: "CA", name: "Canva", category: "Creative production" },
+  { mark: "GA", name: "Google Analytics", category: "Insights & measurement" },
+  { mark: "ME", name: "Meta Business Suite", category: "Social management" },
+  { mark: "HS", name: "HubSpot", category: "CRM & lead journeys" },
+  { mark: "MC", name: "Mailchimp", category: "Email marketing" },
+  { mark: "NO", name: "Notion", category: "Planning & systems" },
+  { mark: "WP", name: "WordPress", category: "Web presence" },
+  { mark: "MK", name: "Make", category: "Workflow automation" },
+];
+
 export default function Home() {
   return <main id="main">
     <section className="hero"><div className="container hero-grid">
@@ -30,7 +42,10 @@ export default function Home() {
         <div className="hero-proof hero-trust"><span aria-hidden="true"><i>AI</i><i>DM</i><i>↗</i></span><p>Strategy first · AI with purpose · Practical next steps</p></div>
       </div>
       <div className="hero-visual hero-media" aria-label="Portrait of Princy Acharya with marketing strategy indicators">
+        <svg className="portrait-contour portrait-contour-one" viewBox="0 0 320 520" aria-hidden="true"><path d="M18 472C71 435 69 355 41 296C11 232 35 169 93 151C154 132 178 84 154 23" /></svg>
+        <svg className="portrait-contour portrait-contour-two" viewBox="0 0 300 430" aria-hidden="true"><path d="M277 15C220 51 234 116 262 160C294 211 276 268 221 277C160 287 128 340 151 417" /></svg>
         <div className="portrait-stage"><img className="profile-portrait" src={siteConfig.profileImage} alt="Princy Acharya, AI Marketing Expert" /></div>
+        <span className="portrait-signature" aria-hidden="true">Princy</span>
         <span className="portrait-label">Princy Acharya · AI Marketing Expert</span>
         <div className="float-card float-one"><Sparkles size={20}/><small>Content system</small><strong>Clear and consistent</strong></div>
         <div className="float-card float-two"><Target size={20}/><small>Strategy signal</small><strong>Focused on growth</strong><div className="signal" aria-hidden="true"><i style={{height:"30%"}}/><i style={{height:"48%"}}/><i style={{height:"64%"}}/><i style={{height:"82%"}}/><i style={{height:"100%"}}/></div></div>
@@ -49,6 +64,18 @@ export default function Home() {
     <section className="section section-dark"><div className="container approach-grid">
       <div className="approach-copy" data-reveal><p className="eyebrow eyebrow-light">My approach</p><h2>I turn AI into a <span className="editorial-italic">practical marketing system</span> for your business.</h2><p className="lead" style={{color:"#b7c1cf"}}>AI works best when it strengthens good marketing—not when it replaces thinking. I connect the tools to your goals, customers, and day-to-day reality.</p><ButtonLink href="/about" variant="light">How I work</ButtonLink></div>
       <div className="approach-panel" data-reveal data-stagger>{pillars.map(({icon:Icon,title,text})=><div className="pillar" key={title}><span className="pillar-icon"><Icon size={22}/></span><div><h3>{title}</h3><p>{text}</p></div></div>)}</div>
+    </div></section>
+
+    <section className="section toolkit-section"><div className="container toolkit-layout">
+      <div className="toolkit-intro" data-reveal="left">
+        <p className="eyebrow handwritten-note">Tools with a purpose</p>
+        <h2>A practical toolkit for <span className="accent editorial-italic">smarter marketing.</span></h2>
+        <p className="lead">The right platform should make your strategy easier to execute—not add another complicated system to manage.</p>
+        <p className="toolkit-principle">I choose tools around your goals, budget, team, and workflow.</p>
+      </div>
+      <div className="tool-board" data-reveal="right" data-stagger aria-label="Marketing platforms and tools">
+        {toolkit.map((tool)=><article className="tool-card" key={tool.name}><span className="tool-mark" aria-hidden="true">{tool.mark}</span><div><strong>{tool.name}</strong><small>{tool.category}</small></div></article>)}
+      </div>
     </div></section>
 
     <section className="section"><div className="container">
