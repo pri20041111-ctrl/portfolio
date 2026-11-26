@@ -6,7 +6,7 @@ export const siteConfig = {
   siteUrl: "https://ai-marketing-expert-portfolio.etherealloach3.chatgpt.site",
   bookingUrl: "/contact#consultation",
   logoImage: "/brand/princy-acharya-logo-handcrafted.webp",
-  profileImage: "/images/profile-placeholder.svg",
+  profileImage: "/images/princy-acharya-portrait.webp",
   socialLinks: [] as { label: string; href: string }[],
 };
 

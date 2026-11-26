@@ -29,9 +29,9 @@ export default function Home() {
         <div className="hero-actions hero-action-group"><ButtonLink href={siteConfig.bookingUrl}>Book a free consultation</ButtonLink><ButtonLink href="/services" variant="secondary">Explore my services</ButtonLink></div>
         <div className="hero-proof hero-trust"><span aria-hidden="true"><i>AI</i><i>DM</i><i>↗</i></span><p>Strategy first · AI with purpose · Practical next steps</p></div>
       </div>
-      <div className="hero-visual hero-media" aria-label="Professional portrait placeholder with marketing strategy indicators">
-        <div className="portrait-stage"><img src={siteConfig.profileImage} alt="Portrait placeholder—replace with your professional photograph" /></div>
-        <span className="portrait-label">Replace with your portrait</span>
+      <div className="hero-visual hero-media" aria-label="Portrait of Princy Acharya with marketing strategy indicators">
+        <div className="portrait-stage"><img className="profile-portrait" src={siteConfig.profileImage} alt="Princy Acharya, AI Marketing Expert" /></div>
+        <span className="portrait-label">Princy Acharya · AI Marketing Expert</span>
         <div className="float-card float-one"><Sparkles size={20}/><small>Content system</small><strong>Clear and consistent</strong></div>
         <div className="float-card float-two"><Target size={20}/><small>Strategy signal</small><strong>Focused on growth</strong><div className="signal" aria-hidden="true"><i style={{height:"30%"}}/><i style={{height:"48%"}}/><i style={{height:"64%"}}/><i style={{height:"82%"}}/><i style={{height:"100%"}}/></div></div>
         <div className="float-card float-three"><Repeat2 size={20}/><small>AI workflow</small><strong>Less repetitive work</strong></div>
@@ -69,7 +69,7 @@ export default function Home() {
     </div></section>
 
     <section className="section section-soft"><div className="container about-preview">
-      <div className="about-photo" data-reveal="scale"><img src={siteConfig.profileImage} alt="Portrait placeholder for the AI marketing expert" /></div>
+      <div className="about-photo" data-reveal="scale"><img className="profile-portrait" src={siteConfig.profileImage} alt="Princy Acharya, AI Marketing Expert" /></div>
       <div className="about-copy" data-reveal="right"><p className="eyebrow handwritten-note">The person behind the strategy</p><h2>Hi, I’m <span className="accent editorial-italic">{siteConfig.name}.</span></h2><p className="lead">I’m an AI Marketing Expert focused on helping small businesses make technology and digital marketing useful—not complicated.</p><p>I combine customer insight, marketing strategy, creative thinking, and practical AI workflows to help businesses build a stronger presence and turn attention into real opportunities.</p><div className="expertise-pills"><span>AI Marketing</span><span>Digital Strategy</span><span>Content</span><span>Automation</span><span>Lead Generation</span><span>Conversion</span></div><ButtonLink href="/about" variant="secondary">Learn more about me</ButtonLink></div>
     </div></section>
 
