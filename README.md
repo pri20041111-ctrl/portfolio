@@ -65,7 +65,7 @@ The production preview is available at [http://127.0.0.1:4175](http://127.0.0.1:
 
 Keep page-specific markup inside its route and extract a component only when it is reused, interactive, or complex enough to benefit from an isolated interface.
 
-The supplied master logo is stored at `public/brand/princy-acharya-logo.png` and referenced through `config/site.ts`; update that one file when replacing the brand mark.
+The supplied master logo remains at `public/brand/princy-acharya-logo.png`. The website-ready handcrafted variant is stored at `public/brand/princy-acharya-logo-handcrafted.png` and selected through `config/site.ts`.
 
 ## Quality checks
 
