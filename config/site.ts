@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Princy Acharya",
   shortName: "PA",
   role: "AI Marketing Expert",
-  email: "hello@yourdomain.com",
+  email: "princyelido@gmail.com",
   siteUrl: "https://ai-marketing-expert-portfolio.etherealloach3.chatgpt.site",
   bookingUrl: "/contact#consultation",
   logoImage: "/brand/princy-acharya-logo-handcrafted.webp",

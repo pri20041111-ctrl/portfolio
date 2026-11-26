@@ -22,13 +22,14 @@ export function ContactForm() {
       const response = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
       const result = await response.json() as { message?: string };
       if (!response.ok) throw new Error(result.message || "Something went wrong.");
-      setStatus("success"); setMessage("Thanks—your message has been received. I'll get back to you soon."); form.reset();
+      setStatus("success"); setMessage("Thanks—your message has been sent to Princy. I'll get back to you soon."); form.reset();
     } catch (error) {
       setStatus("error"); setMessage(error instanceof Error ? error.message : "Something went wrong. Please try again.");
     }
   }
 
   return <form className="contact-form" onSubmit={handleSubmit} noValidate>
+    <input className="form-honeypot" type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" />
     <div className="form-grid">
       <label><span>Name *</span><input name="name" autoComplete="name" required minLength={2} /></label>
       <label><span>Email *</span><input name="email" type="email" autoComplete="email" required /></label>
@@ -39,6 +40,7 @@ export function ContactForm() {
       <label className="form-full"><span>Tell me about your goals and challenges *</span><textarea name="message" rows={6} required minLength={20} maxLength={2000} /></label>
     </div>
     <button type="submit" className="button button-primary form-submit" disabled={status === "loading"}>{status === "loading" ? <><LoaderCircle className="spin" /> Sending…</> : "Send message"}</button>
+    <p className="form-disclosure">Your message is securely delivered to Princy by FormSubmit. Your details are used only to respond to your enquiry.</p>
     {message && <p className={`form-status form-${status}`} role="status">{message}</p>}
   </form>;
 }
