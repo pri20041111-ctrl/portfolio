@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { LoaderCircle } from "lucide-react";
+import { siteConfig } from "@/config/site";
 
 type Status = "idle" | "loading" | "success" | "error";
 
@@ -19,7 +20,24 @@ export function ContactForm() {
     }
     setStatus("loading"); setMessage("");
     try {
-      const response = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+      const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          _subject: `New portfolio enquiry from ${String(data.name)}`,
+          _template: "table",
+          _url: `${siteConfig.siteUrl}/contact`,
+          _replyto: String(data.email),
+          _honey: String(data._honey || ""),
+          Name: String(data.name),
+          Email: String(data.email),
+          "Business name": String(data.business),
+          Website: String(data.website || "Not provided"),
+          Phone: String(data.phone || "Not provided"),
+          "Help requested": String(data.need),
+          Message: String(data.message),
+        }),
+      });
       const result = await response.json() as { message?: string };
       if (!response.ok) throw new Error(result.message || "Something went wrong.");
       setStatus("success"); setMessage("Thanks—your message has been sent to Princy. I'll get back to you soon."); form.reset();
