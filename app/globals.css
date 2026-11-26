@@ -279,3 +279,13 @@ h3{font-weight:600;letter-spacing:-.018em}
 @media(prefers-reduced-motion:reduce){
   .hero:before,.hero:after{animation:none!important}
 }
+
+/* Supplied Princy Acharya brand mark */
+.brand-logo-frame{width:58px;height:52px;display:grid;place-items:center;flex:0 0 auto}
+.brand-logo-frame img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;filter:drop-shadow(0 5px 10px rgba(37,41,35,.14))}
+.brand-light .brand-logo-frame{padding:3px;border:1px solid rgba(216,198,165,.38);border-radius:13px;background:rgba(248,246,240,.96)}
+.brand-light .brand-logo-frame img{filter:drop-shadow(0 4px 8px rgba(37,41,35,.12))}
+
+@media(max-width:760px){
+  .brand-logo-frame{width:48px;height:42px}
+}

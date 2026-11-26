@@ -9,7 +9,7 @@ export function SiteFooter() {
       <div><p>Get an expert view of what is working, what is missing, and where your strongest opportunities are.</p><ButtonLink href={siteConfig.bookingUrl} variant="light">Book a free consultation</ButtonLink></div>
     </div>
     <div className="container footer-grid" data-reveal data-stagger>
-      <div className="footer-brand"><a href="/" className="brand brand-light"><span className="brand-monogram">{siteConfig.shortName}</span><span><strong>{siteConfig.name}</strong><small>{siteConfig.role}</small></span></a><p>Practical AI and digital marketing strategy for small businesses that need a clearer way forward.</p></div>
+      <div className="footer-brand"><a href="/" className="brand brand-light"><span className="brand-logo-frame"><img src={siteConfig.logoImage} alt="" aria-hidden="true" /></span><span><strong>{siteConfig.name}</strong><small>{siteConfig.role}</small></span></a><p>Practical AI and digital marketing strategy for small businesses that need a clearer way forward.</p></div>
       <div><h3>Navigate</h3>{navigation.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}</div>
       <div><h3>Services</h3>{services.slice(0, 4).map((service) => <a key={service.slug} href={`/services#${service.slug}`}>{service.title}</a>)}</div>
       {siteConfig.socialLinks.length > 0 && <div><h3>Connect</h3>{siteConfig.socialLinks.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}</div>}

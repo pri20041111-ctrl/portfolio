@@ -24,7 +24,7 @@ export function SiteHeader() {
   return <header className={`site-header ${scrolled ? "is-scrolled" : ""} ${open ? "menu-open" : ""}`}>
     <div className="container nav-wrap">
       <a href="/" className="brand" aria-label="Home" onClick={() => setOpen(false)}>
-        <span className="brand-monogram">{siteConfig.shortName}</span>
+        <span className="brand-logo-frame"><img src={siteConfig.logoImage} alt="" aria-hidden="true" /></span>
         <span><strong>{siteConfig.name}</strong><small>{siteConfig.role}</small></span>
       </a>
       <button className="menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
