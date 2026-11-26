@@ -92,6 +92,8 @@ export type BlogPost = {
   date: string;
   readTime: string;
   accent: string;
+  image: string;
+  imageAlt: string;
   content: { heading: string; paragraphs: string[]; bullets?: string[] }[];
 };
 
@@ -104,6 +106,8 @@ export const blogPosts: BlogPost[] = [
     date: "November 18, 2026",
     readTime: "7 min read",
     accent: "blue",
+    image: "/images/blog/ai-for-small-business.webp",
+    imageAlt: "A small business marketing workspace surrounded by seven tactile AI-assisted growth ideas",
     content: [
       { heading: "Start with the work, not the tool", paragraphs: ["AI is most useful when it removes a real constraint. Begin by listing the marketing tasks that are repetitive, slow, or difficult to start—then decide where assistance would create the most value."] },
       { heading: "Research your customers faster", paragraphs: ["AI can help organize interview notes, reviews, search queries, and sales conversations into recurring themes. Those patterns can improve your message, content topics, and offer positioning."], bullets: ["Summarize recurring questions", "Group feedback by problem", "Turn raw notes into messaging hypotheses"] },
@@ -120,6 +124,8 @@ export const blogPosts: BlogPost[] = [
     date: "November 11, 2026",
     readTime: "6 min read",
     accent: "violet",
+    image: "/images/blog/social-media-customers.jpg",
+    imageAlt: "A paper pathway connecting social media content to a real customer conversation",
     content: [
       { heading: "Consistency is only one part of the system", paragraphs: ["Posting often can make your business visible, but visibility alone does not explain why someone should care, trust you, or take the next step."] },
       { heading: "Match content to customer questions", paragraphs: ["Strong content makes the customer feel understood. Use real sales questions, objections, and decision criteria as the raw material for your content plan."], bullets: ["Problem-aware content", "Decision-making content", "Proof and process content", "Clear next-step content"] },
@@ -134,6 +140,8 @@ export const blogPosts: BlogPost[] = [
     date: "November 4, 2026",
     readTime: "8 min read",
     accent: "cyan",
+    image: "/images/blog/choosing-ai-tools.jpg",
+    imageAlt: "A carefully selected set of AI marketing tools arranged on an editorial desk",
     content: [
       { heading: "A tool should earn its place", paragraphs: ["Choose tools based on a defined workflow and outcome. If a product adds another dashboard but does not save time, improve quality, or reveal useful insight, it is probably not helping."] },
       { heading: "Evaluate the whole workflow", paragraphs: ["Look beyond a single impressive feature. Consider how information enters the tool, who reviews the output, and how the result reaches the customer."], bullets: ["Ease of use", "Data and privacy controls", "Output quality", "Integration with current tools", "Ongoing cost"] },
@@ -148,6 +156,8 @@ export const blogPosts: BlogPost[] = [
     date: "October 28, 2026",
     readTime: "9 min read",
     accent: "indigo",
+    image: "/images/blog/digital-strategy-with-ai.jpg",
+    imageAlt: "A connected paper map linking audience, content, channels and business growth",
     content: [
       { heading: "Define the business outcome", paragraphs: ["Start with the result the business needs: more qualified consultations, repeat purchases, local discovery, or a stronger pipeline. This keeps the marketing plan grounded."] },
       { heading: "Choose a focused customer and message", paragraphs: ["AI can accelerate research, but the strategy still needs a clear decision about who matters most and what problem the business is best positioned to solve."] },
@@ -162,6 +172,8 @@ export const blogPosts: BlogPost[] = [
     date: "October 21, 2026",
     readTime: "6 min read",
     accent: "slate",
+    image: "/images/blog/marketing-automation-human.jpg",
+    imageAlt: "A warm handcrafted marketing workflow that ends with a personal human message",
     content: [
       { heading: "Automate coordination, not care", paragraphs: ["Scheduling, tagging, routing, reminders, and reporting are good automation candidates. Empathy, negotiation, and nuanced advice usually are not."] },
       { heading: "Map the trigger and the handoff", paragraphs: ["Every automation needs a clear start, expected output, error path, and owner. This prevents silent failures and confusing customer experiences."] },
@@ -176,6 +188,8 @@ export const blogPosts: BlogPost[] = [
     date: "October 14, 2026",
     readTime: "7 min read",
     accent: "rose",
+    image: "/images/blog/ai-social-media-brand-voice.webp",
+    imageAlt: "A creator selecting an expressive social media concept beside a microphone and notebook",
     content: [
       { heading: "Give AI something specific to work with", paragraphs: ["The strongest output begins with real source material: your point of view, customer questions, examples, offers, and brand guidelines."] },
       { heading: "Use a staged workflow", paragraphs: ["Separate ideation, drafting, editing, and approval. Trying to generate a perfect post in one prompt usually produces bland content."], bullets: ["Start from a real insight", "Draft for one audience and goal", "Edit for voice and accuracy", "Add a natural next step"] },
