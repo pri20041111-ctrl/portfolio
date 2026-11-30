@@ -4,16 +4,17 @@ Production portfolio website for Princy Acharya, an AI-powered digital marketing
 
 ## Technology
 
+- Next.js 16 App Router
 - React 19 and TypeScript
-- Vinext / Next-compatible App Router
-- Cloudflare Workers deployment through ChatGPT Sites
+- Tailwind CSS 4
 - Manrope, Cormorant Garamond, and Allura typography
 - Lucide icon system
+- Vercel-ready Node.js 22 runtime
 
 ## Project structure
 
 ```text
-app/                    Routes, metadata, global styles, and API handlers
+app/                    Routes, metadata, and global styles
 components/
   effects/              Browser-side visual behavior
   forms/                Interactive forms
@@ -26,18 +27,14 @@ content/                Services, articles, and editorial content
 public/
   brand/                 Favicon and brand marks
   images/                Site imagery and placeholders
-worker/                  Cloudflare Worker entry point
-scripts/                 Build and Sites runtime tooling
 ```
-
-The framework-owned `db/`, `drizzle/`, `examples/`, `vendor/`, and connector files remain isolated from the portfolio code so optional platform capabilities can be enabled without restructuring the application.
 
 ## Local development
 
-Install the locked dependencies:
+Install dependencies:
 
 ```powershell
-npm run install:ci
+npm install
 ```
 
 Start the development server with hot reload:
@@ -46,14 +43,14 @@ Start the development server with hot reload:
 npm run dev
 ```
 
-Build and preview the production Worker locally:
+Build and preview the production application locally:
 
 ```powershell
 npm run build
-npm start -- --port 4175
+npm start
 ```
 
-The production preview is available at [http://127.0.0.1:4175](http://127.0.0.1:4175).
+The development server uses [http://localhost:3000](http://localhost:3000) by default. To use port 4175, run `npm run dev -- --port 4175`.
 
 ## Common updates
 
@@ -75,8 +72,17 @@ Before publishing:
 npm run build
 ```
 
-Verify the primary routes (`/`, `/about`, `/services`, `/blog`, and `/contact`) at desktop and mobile widths. Do not commit generated `dist/`, `.next/`, `.vinext/`, `.wrangler/`, or `.sites-runtime/` output.
+Verify the primary routes (`/`, `/about`, `/services`, `/blog`, and `/contact`) at desktop and mobile widths. Do not commit generated `.next/` output.
 
-## Deployment
+## Vercel deployment
 
-The tracked `.openai/hosting.json` binds this repository to its existing ChatGPT Sites project. Publication is handled through the Sites workflow so the pushed source commit and deployment archive always match.
+Import the repository into Vercel and use the automatically detected defaults:
+
+- Framework Preset: **Next.js**
+- Root Directory: `./`
+- Build Command: `npm run build`
+- Output Directory: Next.js default (`.next`); do not override it
+- Install Command: `npm install`
+- Node.js Version: `22.x`
+
+No custom Vercel environment variables are required when Vercel system environment variables are enabled. The site automatically uses `VERCEL_PROJECT_PRODUCTION_URL` for canonical metadata, while the contact form uses the visitor's current deployment origin. Set `NEXT_PUBLIC_SITE_URL` only when you want to force a specific custom domain. Pushes to the connected production branch will trigger new deployments automatically.

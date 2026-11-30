@@ -1,4 +1,4 @@
-import { ArrowRight, Bot, BrainCircuit, ChartNoAxesCombined, CheckCircle2, Clock3, Eye, FileText, Lightbulb, Megaphone, MousePointerClick, Repeat2, Search, Sparkles, Target, Users } from "lucide-react";
+import { ArrowRight, Bot, BrainCircuit, ChartNoAxesCombined, Clock3, Eye, FileText, Lightbulb, Megaphone, MousePointerClick, Repeat2, Search, Sparkles, Target, Users } from "lucide-react";
 import { ButtonLink } from "@/components/shared/button-link";
 import { CTASection } from "@/components/sections/cta-section";
 import { SectionHeading } from "@/components/sections/section-heading";

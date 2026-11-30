@@ -10,6 +10,15 @@ export const siteConfig = {
   socialLinks: [] as { label: string; href: string }[],
 };
 
+export function getSiteUrl() {
+  const configuredUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  const vercelProductionDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
+  if (configuredUrl) return configuredUrl.replace(/\/$/, "");
+  if (vercelProductionDomain) return `https://${vercelProductionDomain}`;
+  return siteConfig.siteUrl;
+}
+
 export const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },

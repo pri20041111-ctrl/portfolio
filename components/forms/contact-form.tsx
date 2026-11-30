@@ -1,20 +1,25 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { siteConfig } from "@/config/site";
 
 export function ContactForm() {
-  const [submitted, setSubmitted] = useState(false);
-
-  useEffect(() => {
-    setSubmitted(new URLSearchParams(window.location.search).get("sent") === "1");
-  }, []);
+  const origin = useSyncExternalStore(
+    () => () => undefined,
+    () => window.location.origin,
+    () => siteConfig.siteUrl,
+  );
+  const submitted = useSyncExternalStore(
+    () => () => undefined,
+    () => new URLSearchParams(window.location.search).get("sent") === "1",
+    () => false,
+  );
 
   return <form className="contact-form" action={`https://formsubmit.co/${siteConfig.email}`} method="POST">
     <input type="hidden" name="_subject" value="New portfolio enquiry for Princy Acharya" />
     <input type="hidden" name="_template" value="table" />
-    <input type="hidden" name="_next" value={`${siteConfig.siteUrl}/contact?sent=1#message`} />
-    <input type="hidden" name="_url" value={`${siteConfig.siteUrl}/contact`} />
+    <input type="hidden" name="_next" value={`${origin}/contact?sent=1#message`} />
+    <input type="hidden" name="_url" value={`${origin}/contact`} />
     <input className="form-honeypot" type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" />
     <div className="form-grid">
       <label><span>Name *</span><input name="name" autoComplete="name" required minLength={2} /></label>

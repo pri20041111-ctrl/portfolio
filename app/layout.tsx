@@ -3,15 +3,17 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteEffects } from "@/components/effects/site-effects";
 import { ButtonLink } from "@/components/shared/button-link";
-import { siteConfig } from "@/config/site";
+import { getSiteUrl, siteConfig } from "@/config/site";
 import "./globals.css";
 
+const siteUrl = getSiteUrl();
+
 export const metadata: Metadata = {
-  metadataBase: new URL(siteConfig.siteUrl),
+  metadataBase: new URL(siteUrl),
   title: { default: `${siteConfig.name} | AI Marketing Expert`, template: `%s | ${siteConfig.name}` },
   description: "Practical AI-powered digital marketing strategy for small businesses that want clearer marketing, better content, and more customer opportunities.",
   keywords: ["AI marketing expert", "AI marketing for small businesses", "AI digital marketing", "small business marketing strategy"],
-  openGraph: { type: "website", title: `${siteConfig.name} | AI Marketing Expert`, description: "Strategy-first AI marketing for small businesses.", url: siteConfig.siteUrl },
+  openGraph: { type: "website", title: `${siteConfig.name} | AI Marketing Expert`, description: "Strategy-first AI marketing for small businesses.", url: siteUrl },
   twitter: { card: "summary_large_image", title: `${siteConfig.name} | AI Marketing Expert`, description: "Strategy-first AI marketing for small businesses." },
   icons: { icon: "/brand/favicon.svg", shortcut: "/brand/favicon.svg" },
 };
